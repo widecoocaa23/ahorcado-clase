@@ -1,0 +1,14 @@
+ventana
+teclado
+cuaderno
+guitarra
+montaña
+camiseta
+paraguas
+naranja
+cocina
+escuela
+jardin
+zapato
+lavadora
+pantalla
